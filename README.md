@@ -7,4 +7,4 @@ C# credential access modules
 - `csharp_credentials_sharpsecdump`
 - `csharp_credentials_sharplaps`
 - `csharp_credentials_adfsdump`
-- `csharp_privesc_krbrelayup`
+- `csharp_credentials_krbrelayup`

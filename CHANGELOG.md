@@ -21,7 +21,7 @@ module or option, major for a removed or renamed module or a removed option.
   - `csharp_credentials_adfsdump`: wraps Mandiant's ADFSDump for AD FS
     signing cert + config dump enabling GoldenSAML (Apache-2.0).
     Closes https://github.com/BC-SECURITY/Empire-Sponsors/issues/1417
-  - `csharp_privesc_krbrelayup`: wraps Dec0ne's KrbRelayUp for Kerberos
+  - `csharp_credentials_krbrelayup`: wraps Dec0ne's KrbRelayUp for Kerberos
     relay local privilege escalation via RBCD/ShadowCreds/ADCS (license TBD).
     Closes https://github.com/BC-SECURITY/Empire-Sponsors/issues/1378
 
