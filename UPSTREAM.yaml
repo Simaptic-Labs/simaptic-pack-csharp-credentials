@@ -1,0 +1,40 @@
+# Upstream provenance for vendored sources.
+# Each entry records the upstream repo, the commit the vendored copy matches,
+# the subdirectory in upstream, the license, and files that differ (empty = exact match).
+
+sources:
+  SharpSecDump:
+    author: G0ldenGunSec
+    commit: ef2463688e405fad0fabb001b3d8869db51da0e0
+    differs: []
+    excluded: [README.md, .gitattributes]
+    license: BSD-3-Clause
+    path: ''
+    repo: https://github.com/G0ldenGunSec/SharpSecDump
+
+  KrbRelayUp:
+    author: Dec0ne
+    commit: e919f78afbacdb2c2e86f17267674069a377011c
+    differs: []
+    excluded: [README.md, Images/, packages/, KrbRelayUp/Interop.NetFwTypeLib.dll]
+    license: none
+    path: ''
+    repo: https://github.com/Dec0ne/KrbRelayUp
+
+  SharpLAPS:
+    author: swisskyrepo (Swissky)
+    commit: 41e468fce15c025bc4368bdf0d41e137f8f9cd10
+    differs: []
+    excluded: [README.md, Screenshot/, .github/]
+    license: MIT
+    path: ''
+    repo: https://github.com/swisskyrepo/SharpLAPS
+
+  ADFSDump:
+    author: Mandiant (FireEye)
+    commit: e55b6f52523875eff4ea60ee9560e335c0ce6c8e
+    differs: []
+    excluded: [README.md, .gitignore, '*.DotSettings.user', '*.csproj.user']
+    license: Apache-2.0
+    path: ''
+    repo: https://github.com/fireeye/ADFSDump
