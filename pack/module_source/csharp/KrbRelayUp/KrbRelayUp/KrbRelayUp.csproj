@@ -43,7 +43,7 @@
       <HintPath>..\packages\BouncyCastle.1.8.9\lib\BouncyCastle.Crypto.dll</HintPath>
     </Reference>
     <Reference Include="Interop.NetFwTypeLib">
-      <HintPath>.\Interop.NetFwTypeLib.dll</HintPath>
+      <HintPath>..\..\..\references\com\Interop.NetFwTypeLib.dll</HintPath>
       <EmbedInteropTypes>True</EmbedInteropTypes>
     </Reference>
     <Reference Include="System" />
