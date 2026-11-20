@@ -12,15 +12,6 @@ sources:
     path: ''
     repo: https://github.com/G0ldenGunSec/SharpSecDump
 
-  KrbRelayUp:
-    author: Dec0ne
-    commit: e919f78afbacdb2c2e86f17267674069a377011c
-    differs: []
-    excluded: [README.md, Images/, packages/, KrbRelayUp/Interop.NetFwTypeLib.dll]
-    license: none
-    path: ''
-    repo: https://github.com/Dec0ne/KrbRelayUp
-
   SharpLAPS:
     author: swisskyrepo (Swissky)
     commit: 41e468fce15c025bc4368bdf0d41e137f8f9cd10
