@@ -29,5 +29,4 @@ upstream commit. See `UPSTREAM.yaml` for full provenance.
 |---|---|---|---|
 | `com/Interop.NetFwTypeLib.dll` | upstream `Dec0ne/KrbRelayUp@e919f78a:KrbRelayUp/Interop.NetFwTypeLib.dll` | none | Dec0ne (committed in upstream) |
 | `nuget/BouncyCastle/1.8.9/BouncyCastle.Crypto.dll` | NuGet `BouncyCastle@1.8.9` | MIT | Legion of the Bouncy Castle |
-
 <!-- sources:end -->
