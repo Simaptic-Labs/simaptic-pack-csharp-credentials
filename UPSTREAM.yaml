@@ -16,7 +16,7 @@ sources:
     author: Dec0ne
     commit: e919f78afbacdb2c2e86f17267674069a377011c
     differs: []
-    excluded: [README.md, Images/, packages/, KrbRelayUp/Interop.NetFwTypeLib.dll]
+    excluded: [README.md, Images/, packages/]
     license: none
     path: ''
     repo: https://github.com/Dec0ne/KrbRelayUp
