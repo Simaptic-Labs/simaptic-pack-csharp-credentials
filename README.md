@@ -22,4 +22,12 @@ upstream commit. See `UPSTREAM.yaml` for full provenance.
 | `pack/module_source/csharp/KrbRelayUp` | [Dec0ne/KrbRelayUp](https://github.com/Dec0ne/KrbRelayUp) | [`e919f78`](https://github.com/Dec0ne/KrbRelayUp/tree/e919f78afbacdb2c2e86f17267674069a377011c) | none |
 | `pack/module_source/csharp/SharpLAPS` | [swisskyrepo/SharpLAPS](https://github.com/swisskyrepo/SharpLAPS) | [`41e468f`](https://github.com/swisskyrepo/SharpLAPS/tree/41e468fce15c025bc4368bdf0d41e137f8f9cd10) | MIT |
 | `pack/module_source/csharp/SharpSecDump` | [G0ldenGunSec/SharpSecDump](https://github.com/G0ldenGunSec/SharpSecDump) | [`ef24636`](https://github.com/G0ldenGunSec/SharpSecDump/tree/ef2463688e405fad0fabb001b3d8869db51da0e0) | BSD-3-Clause |
+
+### Reference assemblies
+
+| Assembly | Source | License | Author |
+|---|---|---|---|
+| `com/Interop.NetFwTypeLib.dll` | upstream `Dec0ne/KrbRelayUp@e919f78a:KrbRelayUp/Interop.NetFwTypeLib.dll` | none | Dec0ne (committed in upstream) |
+| `nuget/BouncyCastle/1.8.9/BouncyCastle.Crypto.dll` | NuGet `BouncyCastle@1.8.9` | MIT | Legion of the Bouncy Castle |
+
 <!-- sources:end -->
