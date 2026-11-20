@@ -31,7 +31,7 @@ options:
       - 'spawn -d domain.local -dc dc01.domain.local -cn YOURPC$ -cp Password123'
       - 'krbscm -d domain.local -dc dc01.domain.local -sc EvilSvc -sp C:\Windows\Temp\payload.exe'
 csharp:
-  UnsafeCompile: false
+  UnsafeCompile: true
   MergeReferences: true
   CompatibleDotNetVersions:
     - Net48

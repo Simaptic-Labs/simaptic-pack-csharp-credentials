@@ -40,9 +40,12 @@ sources:
     repo: https://github.com/mandiant/ADFSDump
 
 references:
-  - file: references/nuget/BouncyCastle/1.8.9/BouncyCastle.Crypto.dll
-    source: NuGet BouncyCastle@1.8.9
-    sha256: 333903c7d22a27098e45fc64b77a264aa220605cfbd3e329c200d7e4b42c881c
-  - file: references/com/Interop.NetFwTypeLib.dll
-    source: Dec0ne/KrbRelayUp@e919f78a:KrbRelayUp/Interop.NetFwTypeLib.dll
-    sha256: c057c45c4d1c30af90d5d31ce20dc9de0837d01e8823cead5e4428716327e4a3
+  - location: nuget/BouncyCastle/1.8.9/BouncyCastle.Crypto.dll
+    nuget: BouncyCastle@1.8.9
+    license: MIT
+    author: Legion of the Bouncy Castle
+  - location: com/Interop.NetFwTypeLib.dll
+    committed:
+      upstream: Dec0ne/KrbRelayUp@e919f78a:KrbRelayUp/Interop.NetFwTypeLib.dll
+    license: none
+    author: Dec0ne (committed in upstream)
