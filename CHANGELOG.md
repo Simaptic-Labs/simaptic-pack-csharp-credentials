@@ -5,7 +5,12 @@ the [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) format. Versions
 follow [semver](https://semver.org): patch for a module fix, minor for a new
 module or option, major for a removed or renamed module or a removed option.
 
-## [Unreleased]
+## [1.1.0]
+
+### Added
+
+- New module `csharp_credentials_azuretokencache` (`AzureTokenCache`): extracts cached Azure/Entra ID credentials from MSAL token caches, WAM Token Broker `.tbres` files, and Azure CLI caches using DPAPI decryption.
+- New module `csharp_credentials_entraprtcookie` (`EntraPRTCookie`): extracts the Primary Refresh Token (PRT) cookie from Entra-joined devices via BrowserCore native messaging for pass-the-PRT attacks.
 
 ## [1.0.0]
 
